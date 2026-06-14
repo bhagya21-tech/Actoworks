@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ActoWorks</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="auth-screen" id="authScreen">
+      <div class="auth-card">
+        <div class="brand auth-brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <strong>ActoWorks</strong>
+            <span>AI Event Copilot</span>
+          </div>
+        </div>
+        <h2>Sign in to your networking command center.</h2>
+        <p>Demo authentication stores your workspace locally so the project behaves like a real SaaS app during judging.</p>
+        <form id="authForm" class="form-panel">
+          <label>
+            Email
+            <input name="email" type="email" value="founder@flowpilot.ai" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" value="actoworks-demo" required />
+          </label>
+          <button class="primary-btn full" type="submit">Continue with Email</button>
+          <button class="ghost-btn full" type="button" id="googleDemo">Continue with Google</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="ai-loader" id="aiLoader" aria-live="polite">
+      <div class="loader-card">
+        <div class="spinner"></div>
+        <strong id="loaderTitle">ActoWorks AI is thinking</strong>
+        <span id="loaderText">Analyzing goals, event data, and follow-up context.</span>
+      </div>
+    </div>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <strong>ActoWorks</strong>
+            <span>Event Copilot</span>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="overview" type="button">
+            <span class="nav-icon">00</span>
+            Command Center
+          </button>
+          <button class="nav-item" data-view="onboarding" type="button">
+            <span class="nav-icon">01</span>
+            Professional Memory
+          </button>
+          <button class="nav-item" data-view="event" type="button">
+            <span class="nav-icon">02</span>
+            Event Intelligence
+          </button>
+          <button class="nav-item" data-view="dashboard" type="button">
+            <span class="nav-icon">03</span>
+            Event Dashboard
+          </button>
+          <button class="nav-item" data-view="followups" type="button">
+            <span class="nav-icon">04</span>
+            Follow-Ups
+          </button>
+        </nav>
+
+        <div class="sidebar-panel">
+          <span class="eyebrow">Signed in</span>
+          <div class="user-card">
+            <strong id="signedInUser">founder@flowpilot.ai</strong>
+            <button class="ghost-btn compact dark-btn" type="button" id="signOut">Sign Out</button>
+          </div>
+        </div>
+
+        <div class="sidebar-panel">
+          <span class="eyebrow">Memory Graph</span>
+          <div class="score-row">
+            <strong id="memoryScore">42%</strong>
+            <span>complete</span>
+          </div>
+          <div class="progress-track">
+            <div id="memoryProgress" class="progress-fill"></div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <span class="eyebrow">Know who to meet</span>
+            <h1>Capture event opportunities before they disappear.</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" type="button" id="resetDemo">Reset</button>
+            <button class="ghost-btn" type="button" id="pitchMode">Pitch Mode</button>
+            <button class="primary-btn" type="button" id="generatePlan">Generate Plan</button>
+          </div>
+        </header>
+
+        <section class="view active" id="overview">
+          <div class="showcase">
+            <div class="showcase-copy">
+              <span class="eyebrow">AI Event Copilot</span>
+              <h2>Turn a crowded event into a ranked action plan.</h2>
+              <p>
+                ActoWorks learns your professional memory, researches the event, ranks who matters,
+                captures conversations, and turns every useful meeting into a follow-up.
+              </p>
+              <div class="hero-actions">
+                <button class="primary-btn" type="button" data-jump="dashboard">View Winning Demo</button>
+                <button class="ghost-btn" type="button" data-jump="onboarding">Edit Memory</button>
+              </div>
+            </div>
+
+            <div class="ai-console" aria-label="ActoWorks AI reasoning console">
+              <div class="console-header">
+                <span>ActoWorks AI</span>
+                <strong id="consoleStatus">Planning</strong>
+              </div>
+              <div class="console-line">
+                <span class="console-dot"></span>
+                Matching founder goals with 1,800 likely attendees
+              </div>
+              <div class="console-line">
+                <span class="console-dot gold"></span>
+                Found 24 investors aligned with seed-stage AI SaaS
+              </div>
+              <div class="console-line">
+                <span class="console-dot blue"></span>
+                Detected 6 warm paths through partners and sessions
+              </div>
+              <div class="console-result">
+                <strong>Best next move</strong>
+                <p>Meet Sarah Johnson before the AI SaaS funding panel and ask for feedback on the seed round narrative.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-grid">
+            <div class="journey-step">
+              <span>Before</span>
+              <strong>Research and rank</strong>
+              <p>Build event knowledge graph, match goals, surface priority people.</p>
+            </div>
+            <div class="journey-step">
+              <span>During</span>
+              <strong>Capture and guide</strong>
+              <p>Record notes, score conversations, suggest the next best action.</p>
+            </div>
+            <div class="journey-step">
+              <span>After</span>
+              <strong>Follow up and remember</strong>
+              <p>Generate tasks, reminders, CRM-ready notes, and relationship history.</p>
+            </div>
+          </div>
+
+          <div class="command-layout">
+            <div class="panel graph-panel">
+              <div class="split-heading">
+                <h3>Relationship Intelligence Map</h3>
+                <span class="live-dot">Live</span>
+              </div>
+              <div class="network-map">
+                <div class="node user-node">You</div>
+                <div class="node investor-node">Investors</div>
+                <div class="node customer-node">Customers</div>
+                <div class="node partner-node">Partners</div>
+                <div class="node session-node">Sessions</div>
+                <div class="connection c1"></div>
+                <div class="connection c2"></div>
+                <div class="connection c3"></div>
+                <div class="connection c4"></div>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="split-heading">
+                <h3>Outcome Forecast</h3>
+                <span class="status-pill">Prize Demo</span>
+              </div>
+              <div class="forecast-list">
+                <div>
+                  <strong>12</strong>
+                  <span>recommended opportunities</span>
+                </div>
+                <div>
+                  <strong>6</strong>
+                  <span>warm introduction paths</span>
+                </div>
+                <div>
+                  <strong>4</strong>
+                  <span>sessions worth attending</span>
+                </div>
+                <div>
+                  <strong>89%</strong>
+                  <span>follow-up readiness</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="onboarding">
+          <div class="section-heading">
+            <div>
+              <h2>Professional Memory Setup</h2>
+              <p>ActoWorks uses this profile to match people, sessions, and follow-up actions to your goals.</p>
+            </div>
+            <span class="status-pill">Foundation</span>
+          </div>
+
+          <div class="form-grid">
+            <form class="panel form-panel" id="profileForm">
+              <h3>Personal Information</h3>
+              <label>
+                Full name
+                <input name="name" value="Aarav Mehta" />
+              </label>
+              <label>
+                Designation
+                <input name="designation" value="Founder & CEO" />
+              </label>
+              <label>
+                Industry
+                <input name="industry" value="AI productivity software" />
+              </label>
+              <label>
+                Experience level
+                <select name="experience">
+                  <option>Early career</option>
+                  <option selected>Founder / Operator</option>
+                  <option>Senior leader</option>
+                  <option>Investor</option>
+                </select>
+              </label>
+            </form>
+
+            <form class="panel form-panel" id="startupForm">
+              <h3>Startup Context</h3>
+              <label>
+                Startup name
+                <input name="startup" value="FlowPilot AI" />
+              </label>
+              <label>
+                Startup description
+                <textarea name="description">AI workspace for sales teams that turns meeting notes into CRM updates, proposals, and next actions.</textarea>
+              </label>
+              <label>
+                Stage
+                <select name="stage">
+                  <option>Idea</option>
+                  <option>MVP</option>
+                  <option selected>Seed</option>
+                  <option>Series A+</option>
+                </select>
+              </label>
+              <label>
+                Team size
+                <input name="team" value="8" />
+              </label>
+            </form>
+          </div>
+
+          <div class="panel">
+            <div class="split-heading">
+              <h3>Goals, Challenges, and What You Need</h3>
+              <button class="ghost-btn compact" type="button" id="saveMemory">Save Memory</button>
+            </div>
+            <div class="tag-groups">
+              <div>
+                <span class="field-title">Professional goals</span>
+                <div class="chip-row" data-group="goals">
+                  <button class="chip selected" type="button">Raise Funding</button>
+                  <button class="chip selected" type="button">Find Customers</button>
+                  <button class="chip" type="button">Hire Talent</button>
+                  <button class="chip selected" type="button">Meet Investors</button>
+                  <button class="chip" type="button">Learn Industry Trends</button>
+                </div>
+              </div>
+              <div>
+                <span class="field-title">Current challenges</span>
+                <div class="chip-row" data-group="challenges">
+                  <button class="chip selected" type="button">Fundraising</button>
+                  <button class="chip" type="button">Hiring</button>
+                  <button class="chip selected" type="button">Sales</button>
+                  <button class="chip" type="button">Growth</button>
+                  <button class="chip" type="button">Product Development</button>
+                </div>
+              </div>
+              <div>
+                <span class="field-title">Looking for</span>
+                <div class="chip-row" data-group="lookingFor">
+                  <button class="chip selected" type="button">Investors</button>
+                  <button class="chip selected" type="button">Customers</button>
+                  <button class="chip" type="button">Engineers</button>
+                  <button class="chip" type="button">Mentors</button>
+                  <button class="chip selected" type="button">Partners</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="event">
+          <div class="section-heading">
+            <div>
+              <h2>Create Event</h2>
+              <p>Enter the event details. The research panel simulates the AI event research agent output.</p>
+            </div>
+            <span class="status-pill">Research Agent</span>
+          </div>
+
+          <div class="event-layout">
+            <form class="panel form-panel" id="eventForm">
+              <h3>Event Details</h3>
+              <label>
+                Event name
+                <input name="eventName" value="Startup Mahakumbh 2026" />
+              </label>
+              <label>
+                Event URL
+                <input name="eventUrl" value="https://example.com/startup-mahakumbh" />
+              </label>
+              <label>
+                Description
+                <textarea name="eventDescription">Large startup ecosystem event with investors, founders, accelerators, enterprise buyers, and policy leaders.</textarea>
+              </label>
+              <label>
+                Date
+                <input name="eventDate" type="date" value="2026-08-21" />
+              </label>
+              <label>
+                Location
+                <input name="location" value="New Delhi, India" />
+              </label>
+              <button class="primary-btn full" type="button" id="researchEvent">Run Event Research</button>
+            </form>
+
+            <div class="panel">
+              <div class="split-heading">
+                <h3>Event Knowledge Graph</h3>
+                <span class="live-dot">Ready</span>
+              </div>
+              <div class="graph-grid" id="knowledgeGraph"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="dashboard">
+          <div class="section-heading">
+            <div>
+              <h2>Event Dashboard</h2>
+              <p>Prioritized opportunity cards based on profile memory, startup context, and event intelligence.</p>
+            </div>
+            <div class="segmented">
+              <button class="active" type="button" data-filter="all">All</button>
+              <button type="button" data-filter="Investor">Investors</button>
+              <button type="button" data-filter="Customer">Customers</button>
+              <button type="button" data-filter="Partner">Partners</button>
+            </div>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric">
+              <span>High priority</span>
+              <strong id="highPriority">0</strong>
+            </div>
+            <div class="metric">
+              <span>Warm intros</span>
+              <strong>6</strong>
+            </div>
+            <div class="metric">
+              <span>Sessions to attend</span>
+              <strong>4</strong>
+            </div>
+            <div class="metric">
+              <span>Expected outcomes</span>
+              <strong>12</strong>
+            </div>
+          </div>
+
+          <div class="briefing-layout">
+            <div class="panel ai-briefing">
+              <div class="split-heading">
+                <h3>AI Match Briefing</h3>
+                <span class="live-dot">Generated</span>
+              </div>
+              <p id="briefingText">
+                Your strongest event strategy is a fundraising plus customer validation route:
+                meet seed AI investors first, validate urgency with enterprise operators, then use
+                partner conversations to create warm follow-up channels.
+              </p>
+              <div class="briefing-points">
+                <span>Primary objective: Seed fundraising</span>
+                <span>Secondary objective: Enterprise pilots</span>
+                <span>Risk: Too many low-value hallway chats</span>
+              </div>
+            </div>
+
+            <div class="panel agenda-panel">
+              <div class="split-heading">
+                <h3>Recommended Event Route</h3>
+                <span class="status-pill">4 stops</span>
+              </div>
+              <div class="route-list">
+                <div><strong>10:15</strong><span>AI SaaS Funding Panel</span></div>
+                <div><strong>11:40</strong><span>Meet XYZ Ventures near Hall B</span></div>
+                <div><strong>14:00</strong><span>Enterprise buyer roundtable</span></div>
+                <div><strong>16:30</strong><span>Partner mixer with accelerators</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-grid" id="opportunityCards"></div>
+        </section>
+
+        <section class="view" id="followups">
+          <div class="section-heading">
+            <div>
+              <h2>Conversation Capture and Follow-Ups</h2>
+              <p>Convert event notes into tasks, reminders, and relationship history.</p>
+            </div>
+            <span class="status-pill">After Event</span>
+          </div>
+
+          <div class="followup-layout">
+            <form class="panel form-panel" id="noteForm">
+              <h3>Capture Conversation</h3>
+              <label>
+                Person
+                <input name="person" value="Sarah Johnson" />
+              </label>
+              <label>
+                Conversation notes
+                <textarea name="notes">Interested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.</textarea>
+              </label>
+              <label>
+                Contact tag
+                <select name="tag">
+                  <option selected>Investor</option>
+                  <option>Customer</option>
+                  <option>Partner</option>
+                  <option>Mentor</option>
+                  <option>Recruit</option>
+                </select>
+              </label>
+              <label>
+                Voice note
+                <input name="voice" type="file" accept="audio/*" />
+              </label>
+              <label>
+                Follow-up date
+                <input name="followDate" type="date" value="2026-08-24" />
+              </label>
+              <button class="primary-btn full" type="button" id="createFollowup">Create AI Follow-Up</button>
+            </form>
+
+            <div class="panel">
+              <div class="split-heading">
+                <h3>Action Queue</h3>
+                <span class="live-dot" id="taskCount">3 open</span>
+              </div>
+              <div class="task-list" id="taskList"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

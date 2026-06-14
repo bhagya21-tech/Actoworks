@@ -1,0 +1,338 @@
+{
+  "users": [
+    {
+      "id": "e81c53bf-fc28-4499-8087-b7a025297dcc",
+      "email": "founder@flowpilot.ai"
+    },
+    {
+      "id": "daf7b481-23c3-4d5a-9bd1-e91ec7a4f1df",
+      "email": "google-founder@actoworks.demo"
+    },
+    {
+      "id": "f8378713-9386-4456-b846-70a1e0d03c31",
+      "email": "rautbhagya16@gmail.com"
+    }
+  ],
+  "workspaces": {
+    "demo": {
+      "profileSaved": true,
+      "activeFilter": "Customer",
+      "workspace": {
+        "profile": {
+          "name": "Bhagyashri Raut",
+          "designation": "intern",
+          "industry": "AI productivity software",
+          "experience": "Early career"
+        },
+        "startup": {
+          "startup": "KodeTalent",
+          "description": "building marketplace for recruiters to hire fresher tech talent ",
+          "stage": "Seed",
+          "team": "2"
+        },
+        "event": {
+          "eventName": "Startup Mahakumbh 2026",
+          "eventUrl": "https://example.com/startup-mahakumbh",
+          "eventDescription": "Large startup ecosystem event with investors, founders, accelerators, enterprise buyers, and policy leaders.",
+          "eventDate": "2026-08-21",
+          "location": "New Delhi, India"
+        },
+        "goals": [
+          "Raise Funding",
+          "Find Customers",
+          "Meet Investors"
+        ],
+        "challenges": [
+          "Fundraising",
+          "Sales"
+        ],
+        "lookingFor": [
+          "Investors",
+          "Customers",
+          "Partners"
+        ]
+      },
+      "graph": [
+        [
+          "Speakers",
+          38,
+          "Startup Mahakumbh 2026 has strong founder and investor programming."
+        ],
+        [
+          "Investors",
+          24,
+          "Seed and Series A investors match the fundraising goal."
+        ],
+        [
+          "Sponsors",
+          16,
+          "Enterprise platforms and startup ecosystem partners are relevant."
+        ],
+        [
+          "Sessions",
+          42,
+          "AI, SaaS, growth, fundraising, and enterprise buyer sessions found."
+        ],
+        [
+          "Workshops",
+          9,
+          "Pitch, sales, and customer discovery workshops are available."
+        ],
+        [
+          "Likely Attendees",
+          1800,
+          "New Delhi, India audience includes founders, buyers, and operators."
+        ]
+      ],
+      "opportunities": [
+        {
+          "name": "Rhea Malhotra",
+          "company": "Northstar Seed Fund",
+          "role": "Seed Investor",
+          "type": "Investor",
+          "priority": "High",
+          "score": 94,
+          "signal": "Seed stage + AI productivity software investment thesis",
+          "reason": "Matches your funding goal because Northstar backs seed teams in AI productivity software.",
+          "action": "Ask for feedback on KodeTalent's round narrative and request one investor intro."
+        },
+        {
+          "name": "Meera Iyer",
+          "company": "ScaleOps Global",
+          "role": "VP Business Operations",
+          "type": "Customer",
+          "priority": "High",
+          "score": 92,
+          "signal": "Buyer role + stated interest in AI productivity software",
+          "reason": "Strong customer target because their team likely feels the pain described in your startup context.",
+          "action": "Ask about their current workflow, quantify the cost of the problem, and propose a pilot."
+        },
+        {
+          "name": "Ananya Bose",
+          "company": "LaunchBridge Accelerator",
+          "role": "Ecosystem Partnerships Lead",
+          "type": "Partner",
+          "priority": "High",
+          "score": 90,
+          "signal": "Portfolio channel + founder community access",
+          "reason": "Can introduce KodeTalent to portfolio companies and startup communities relevant to AI productivity software.",
+          "action": "Pitch a partner pilot with a clear benefit for their portfolio startups."
+        },
+        {
+          "name": "Arjun Menon",
+          "company": "Operator Angels",
+          "role": "Angel Investor",
+          "type": "Investor",
+          "priority": "Medium",
+          "score": 86,
+          "signal": "Angel network + founder-led sales experience",
+          "reason": "Relevant because you selected fundraising and need investors who understand early AI productivity software execution.",
+          "action": "Share your traction, ask what proof is missing, and capture next-step objections."
+        },
+        {
+          "name": "Kabir Shah",
+          "company": "EnterpriseWorks",
+          "role": "Head of Partnerships",
+          "type": "Customer",
+          "priority": "Medium",
+          "score": 82,
+          "signal": "Enterprise buying influence + event attendance",
+          "reason": "Useful validation contact at Startup Mahakumbh 2026 for understanding buying urgency in AI productivity software.",
+          "action": "Validate budget owner, decision timeline, and integration requirements."
+        }
+      ],
+      "tasks": [
+        {
+          "title": "Follow up with Sarah Johnson",
+          "due": "Aug 24, 2026",
+          "detail": "Investor conversation summarized by AI. Interested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.",
+          "emailDraft": "Subject: Follow-up from the event\n\nHi Sarah,\n\nIt was great speaking with you. I captured the key point from our conversation:\n\nInterested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.\n\nA useful next step would be to share more context and schedule a short call.\n\nBest,\nAarav"
+        },
+        {
+          "title": "Follow up with Sarah Johnson",
+          "due": "Aug 24, 2026",
+          "detail": "Investor conversation summarized by AI. Interested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.",
+          "emailDraft": "Subject: Follow-up from the event\n\nHi Sarah,\n\nIt was great speaking with you. I captured the key point from our conversation:\n\nInterested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.\n\nA useful next step would be to share more context and schedule a short call.\n\nBest,\nAarav"
+        },
+        {
+          "title": "Plan intro with Meera Iyer",
+          "due": "Today",
+          "detail": "Meera Iyer (VP Business Operations at ScaleOps Global) is a customer opportunity pulled from your current event plan.",
+          "emailDraft": "Subject: Intro with Meera Iyer\n\nHi Meera,\n\nI'd like to plan a short intro based on our event strategy.\n\nBest,\nAarav"
+        },
+        {
+          "title": "Send Sarah Johnson seed deck and usage metrics",
+          "due": "Aug 24, 2026",
+          "detail": "Include pilot retention, CRM update accuracy, and target raise size."
+        },
+        {
+          "title": "Book demo with Vikram Rao",
+          "due": "Aug 25, 2026",
+          "detail": "Focus demo on sales call notes, CRM sync, and manager visibility."
+        },
+        {
+          "title": "Share partner one-pager with Maya Chen",
+          "due": "Aug 27, 2026",
+          "detail": "Frame the offer around accelerator portfolio outcomes."
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "f8b25cd9-3bb4-45da-929d-d82d7b3bf618",
+      "eventName": "Startup Mahakumbh 2026",
+      "eventUrl": "https://example.com/startup-mahakumbh",
+      "eventDescription": "Large startup ecosystem event with investors, founders, accelerators, enterprise buyers, and policy leaders.",
+      "eventDate": "2026-08-21",
+      "location": "New Delhi, India",
+      "graph": [
+        [
+          "Speakers",
+          38,
+          "Startup Mahakumbh 2026 has strong founder and investor programming."
+        ],
+        [
+          "Investors",
+          24,
+          "Seed and Series A investors match the fundraising goal."
+        ],
+        [
+          "Sponsors",
+          16,
+          "Enterprise platforms and startup ecosystem partners are relevant."
+        ],
+        [
+          "Sessions",
+          42,
+          "AI, SaaS, growth, fundraising, and enterprise buyer sessions found."
+        ],
+        [
+          "Workshops",
+          9,
+          "Pitch, sales, and customer discovery workshops are available."
+        ],
+        [
+          "Likely Attendees",
+          1800,
+          "New Delhi, India audience includes founders, buyers, and operators."
+        ]
+      ]
+    },
+    {
+      "id": "3c4826d9-7f3f-450e-b707-b229548d50bc",
+      "eventName": "Startup Mahakumbh 2026",
+      "eventUrl": "https://example.com/startup-mahakumbh",
+      "eventDescription": "Large startup ecosystem event with investors, founders, accelerators, enterprise buyers, and policy leaders.",
+      "eventDate": "2026-08-21",
+      "location": "New Delhi, India",
+      "graph": [
+        [
+          "Speakers",
+          38,
+          "Startup Mahakumbh 2026 has strong founder and investor programming."
+        ],
+        [
+          "Investors",
+          24,
+          "Seed and Series A investors match the fundraising goal."
+        ],
+        [
+          "Sponsors",
+          16,
+          "Enterprise platforms and startup ecosystem partners are relevant."
+        ],
+        [
+          "Sessions",
+          42,
+          "AI, SaaS, growth, fundraising, and enterprise buyer sessions found."
+        ],
+        [
+          "Workshops",
+          9,
+          "Pitch, sales, and customer discovery workshops are available."
+        ],
+        [
+          "Likely Attendees",
+          1800,
+          "New Delhi, India audience includes founders, buyers, and operators."
+        ]
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "Rhea Malhotra",
+      "company": "Northstar Seed Fund",
+      "role": "Seed Investor",
+      "type": "Investor",
+      "priority": "High",
+      "score": 94,
+      "signal": "Seed stage + AI productivity software investment thesis",
+      "reason": "Matches your funding goal because Northstar backs seed teams in AI productivity software.",
+      "action": "Ask for feedback on KodeTalent's round narrative and request one investor intro."
+    },
+    {
+      "name": "Meera Iyer",
+      "company": "ScaleOps Global",
+      "role": "VP Business Operations",
+      "type": "Customer",
+      "priority": "High",
+      "score": 92,
+      "signal": "Buyer role + stated interest in AI productivity software",
+      "reason": "Strong customer target because their team likely feels the pain described in your startup context.",
+      "action": "Ask about their current workflow, quantify the cost of the problem, and propose a pilot."
+    },
+    {
+      "name": "Ananya Bose",
+      "company": "LaunchBridge Accelerator",
+      "role": "Ecosystem Partnerships Lead",
+      "type": "Partner",
+      "priority": "High",
+      "score": 90,
+      "signal": "Portfolio channel + founder community access",
+      "reason": "Can introduce KodeTalent to portfolio companies and startup communities relevant to AI productivity software.",
+      "action": "Pitch a partner pilot with a clear benefit for their portfolio startups."
+    },
+    {
+      "name": "Arjun Menon",
+      "company": "Operator Angels",
+      "role": "Angel Investor",
+      "type": "Investor",
+      "priority": "Medium",
+      "score": 86,
+      "signal": "Angel network + founder-led sales experience",
+      "reason": "Relevant because you selected fundraising and need investors who understand early AI productivity software execution.",
+      "action": "Share your traction, ask what proof is missing, and capture next-step objections."
+    },
+    {
+      "name": "Kabir Shah",
+      "company": "EnterpriseWorks",
+      "role": "Head of Partnerships",
+      "type": "Customer",
+      "priority": "Medium",
+      "score": 82,
+      "signal": "Enterprise buying influence + event attendance",
+      "reason": "Useful validation contact at Startup Mahakumbh 2026 for understanding buying urgency in AI productivity software.",
+      "action": "Validate budget owner, decision timeline, and integration requirements."
+    }
+  ],
+  "followups": [
+    {
+      "id": "80b85e41-f47d-4ef0-ac6d-955857aecf03",
+      "title": "Follow up with Sarah Johnson",
+      "due": "2026-08-24",
+      "tag": "Investor",
+      "detail": "Investor conversation summarized by AI. Interested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.",
+      "emailDraft": "Subject: Follow-up from the event\n\nHi Sarah,\n\nIt was great speaking with you. I captured the key point from our conversation:\n\nInterested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.\n\nA useful next step would be to share more context and schedule a short call.\n\nBest,\nAarav"
+    },
+    {
+      "id": "3b8a4908-75e2-49ee-9566-830d06f1cb92",
+      "title": "Follow up with Sarah Johnson",
+      "due": "2026-08-24",
+      "tag": "Investor",
+      "detail": "Investor conversation summarized by AI. Interested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.",
+      "emailDraft": "Subject: Follow-up from the event\n\nHi Sarah,\n\nIt was great speaking with you. I captured the key point from our conversation:\n\nInterested in AI workflow automation for portfolio sales teams. Asked for metrics and pilot customer references.\n\nA useful next step would be to share more context and schedule a short call.\n\nBest,\nAarav"
+    }
+  ]
+}

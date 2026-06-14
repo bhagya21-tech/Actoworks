@@ -1,0 +1,19 @@
+{
+  "name": "actoworks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Event Copilot and Relationship Intelligence Platform prototype.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js"
+  },
+  "keywords": [
+    "events",
+    "networking",
+    "ai",
+    "startup",
+    "relationship-intelligence"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
